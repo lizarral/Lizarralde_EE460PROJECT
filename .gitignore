@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+!.env.example
+
+data/hagrid_subset/
+data/audio/
+models/
+results/
+*.zip
+*.tar.gz
